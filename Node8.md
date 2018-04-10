@@ -29,6 +29,20 @@ Migrating individual webtasks to Node 8 does not immediately affect your wt-cli 
 
 Once you have ported all relevant webtasks from Node 4 to Node 8, you can *permanently* update your wt-cli profile to use Node 8. To do this, run `wt init --node8`, and use the same credentials you used originally when setting up wt-cli. After the initialization is complete, all default `wt` commands will manage your Node 8 webtasks. 
 
+### wt-cli migration synopsis
+
+`wt edit {webtask_name} --node8` 
+
+Edits a Node 8 copy of a webtask. When the command is run for the first time, it creates a copy of the Node 4 webtask in a Node 8 environment.
+
+`wt init --node8`
+
+Permanently switches the wt-cli profile from Node 4 to Node 8. **NOTE** you must use the same credentials to authenticate as were used during the original setup.
+
+`wt edit {webtask_name}`
+
+If ran before profile migration with `wt init --node8`, edits the Node 4 webtask. After profile migration, edits the Node 8 webtask. 
+
 ### Support
 
 If you have any questions, you can find us on [webtask-chat.slack.com](https://webtask-chat.slack.com) (you can [join here](https://skynet.run.webtask.io/webtask-signup)). Or you can file an issue in this repository. 
