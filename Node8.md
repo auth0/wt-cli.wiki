@@ -9,9 +9,9 @@ If you have any non-migrated webtasks on 5/15/2018, we will automatically migrat
 
 Ensure you are using wt-cli@9.2 or later. 
 
-You can issue `wt ls` command to see the list of all your webtasks. Those marked with *Node 4* require migration. 
+You can issue `wt ls` command to see the list of all your Node 4 webtasks. You can issue the `wt ls --node8` command to see the list of webtasks that had already been migrated to Node 8. 
 
-You will see a similar warning when trying to edit a Node 4 webtask with `wt edit`. 
+You will also see a warning when trying to edit a Node 4 webtask with `wt edit`. 
 
 ### Migrate a Webtask
 
