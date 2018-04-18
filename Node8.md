@@ -44,6 +44,8 @@ By default the command will migrate all webtasks managed by the profile. You can
 
 After the initial migration is finished, you can edit and test a copy of your webtask in the Node 8 environment. 
 
+If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://webtask.io/migration-guide).  
+
 ### Edit and test a copy of your webtask in the Node 8 environment.  
 
 Ensure you are using wt-cli@9.3 or later. 
@@ -105,6 +107,8 @@ If ran before permanently switching the profile to Node 8 with `wt init ... --no
 After the profile had been permanently switched to Node 8, edits the Node 8 webtask. 
 
 ### Support
+
+If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://webtask.io/migration-guide).  
 
 If you have any questions, you can find us on [webtask-chat.slack.com](https://webtask-chat.slack.com) (you can [join here](https://skynet.run.webtask.io/webtask-signup)). Or you can file an issue in this repository. 
 
