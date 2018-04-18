@@ -1,0 +1,79 @@
+# Migrating your webtasks from Node 4 to Node 8
+
+If you are reading this, you must have previously used [webtask.io](https://webtask.io/) to create some Node 4 webtasks. **Node 4 reaches end of life on 4/30/2018 and will no longer be supported.** You must migrate your webtasks to use Node 8 using the instructions below.
+
+If you have not completed the migration process as described in this document by 5/15/2018, we will automatically migrate all your Node 4 webtasks and CRON jobs to Node 8. Given the differences in execution environments and NPM modules, some of them may break. Therefore we strongly recommend that you perform the manual migration steps below, which allows you to test and stage your webtasks before taking a dependency on the Node 8 version.
+
+### Migration Overview
+
+1. Switch the Editor to the new Node 8 environment with the `Switch to Node 8` button.
+1. Dry run the migration process to check for migration issues.
+1. Review the migration warnings and errors.
+1. Run the migration process.
+1. Test execution in the Node 8 environment.
+1. Switch profile to Node 8 with the `Permanently switch to Node 8` button.
+
+### Switch the Editor to the Node 8 Environment
+
+The webtask.io editor has been updated to allow you to switch between the Node 4 and Node 8 environments. To begin the migration process, you must switch to the Node 8 environment.
+
+- Navigate to [webtask.io/make](https://webtask.io/make), and authenticate. 
+- Click the `Switch to Node 8` button located in the upper left-hand corner. 
+
+[![Node 4 Editor](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments2.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments2.png)
+
+**Note:** Switching the editor to the Node 8 environment is not a destructive change. You can easily switch back using the `Switch back to Node 4` button or by slimply refreshing your browser.
+
+### Dry Run the Migration Process
+
+After switching to the Node 8 environment, the editor will display the **Import From Node 4** dialog. This dialog gives you the ability to simulate the migration process performing all of the migration steps without commiting any changes. Any issues encounted during the simulation will be displayed and you can review them prior to starting the migration process.
+
+To run the dry run simulation, follow these steps:
+
+- If the **Import From Node 4** dialog is not displayed, click the `Import from Node 4` button.
+- Select the webtasks you want to run the simulation on by ticking the checkbox next to each task.
+    - **Note:** By default all webtasks will be selected.
+- Click the `Dry run (#)` button.
+
+[![Dry Run](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run.png)
+
+The editor will begin to simulate running each selected webtask through the migration process. Once completed, a status for each webtask will be displayed. Located at the top of this display is a summary of the process with counts of the webtasks with the state. You can click these lables to filter the display to only show those webtasks.
+
+[![Simulation Result](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result.png)
+
+To view details on the warnings generated in the simulation process, click the **warnings** link next to the webtask. See the [Migration Guidance for Warnings](https://github.com/auth0/wt-cli/wiki/Node8-Migration-Warnings) document for details on each warning and remediation steps.
+
+[![Migration Warning](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-migration-warning.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-migration-warning.png)
+
+To return to the migration result list, click the `Back to results` button.
+
+### Run the Migration Process
+
+Once you are satisfied that you can mitigate any warnings discovered by running the dry run process, you can safely import your Node 4 webtasks to the new Node 8 environment.
+
+To start the import process from the dry run results display:
+
+- Click the `Import` button.
+
+[![Dry Run Result Import](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result-import.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result-import.png)
+
+This will copy each of the webtasks selected for the dry run simulation and all associated data to the Node 8 environment.
+
+To start the import process from the editor desktop:
+
+- Click the `Import from Node 4` button.
+- Select the webtasks you want import by ticking the checkbox next to each task.
+    - **Note:** By default all webtasks will be selected.
+- Click the `Import (#)` button.
+
+[![Import](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-import.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-import.png)
+
+The editor will begin to run each selected webtask through the migration process. Once completed, a status for each webtask will be displayed similar to the dry run display.You can view a full screen migration report by clicking the `View full report` button.
+
+**Note:** The migration process will create a new webtask named **webtaskio-migration-report**. You can view the migration report at any time by viewing the public URL of this webtask.
+
+### Support
+
+If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://github.com/auth0/wt-cli/wiki/Node8-Migration-Warnings).  
+
+If you have any questions, you can find us on [webtask-chat.slack.com](https://webtask-chat.slack.com) (you can [join here](https://skynet.run.webtask.io/webtask-signup)). Or you can file an issue in this repository. 
