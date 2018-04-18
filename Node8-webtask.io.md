@@ -1,6 +1,6 @@
 # Migrating your webtasks from Node 4 to Node 8
 
-If you are reading this, you must have previously used [webtask.io](https://webtask.io/) to create some Node 4 webtasks. **Node 4 reaches end of life on 4/30/2018 and will no longer be supported.** You must migrate your webtasks to use Node 8 using the instructions below.
+If you are reading this, you must have previously used [webtask.io](https://webtask.io/) to create some Node 4 webtasks. **Node 4 reaches the end of life on 4/30/2018 and will no longer be supported.** You must migrate your webtasks to use Node 8 using the instructions below.
 
 If you have not completed the migration process as described in this document by 5/15/2018, we will automatically migrate all your Node 4 webtasks and CRON jobs to Node 8. Given the differences in execution environments and NPM modules, some of them may break. Therefore we strongly recommend that you perform the manual migration steps below, which allows you to test and stage your webtasks before taking a dependency on the Node 8 version.
 
@@ -22,11 +22,11 @@ The webtask.io editor has been updated to allow you to switch between the Node 4
 
 [![Node 4 Editor](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments2.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments2.png)
 
-**Note:** Switching the editor to the Node 8 environment is not a destructive change. You can easily switch back using the `Switch back to Node 4` button or by slimply refreshing your browser.
+**Note:** Switching the editor to the Node 8 environment is not a destructive change. You can easily switch back using the `Switch back to Node 4` button or by simply refreshing your browser.
 
 ### Dry Run the Migration Process
 
-After switching to the Node 8 environment, the editor will display the **Import From Node 4** dialog. This dialog gives you the ability to simulate the migration process performing all of the migration steps without commiting any changes. Any issues encounted during the simulation will be displayed and you can review them prior to starting the migration process.
+After switching to the Node 8 environment, the editor will display the **Import From Node 4** dialog. This dialog gives you the ability to simulate the migration process performing all of the migration steps without committing any changes. Any issues encountered during the simulation will be displayed and you can review them prior to starting the migration process.
 
 To run the dry run simulation, follow these steps:
 
@@ -37,7 +37,7 @@ To run the dry run simulation, follow these steps:
 
 [![Dry Run](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run.png)
 
-The editor will begin to simulate running each selected webtask through the migration process. Once completed, a status for each webtask will be displayed. Located at the top of this display is a summary of the process with counts of the webtasks with the state. You can click these lables to filter the display to only show those webtasks.
+The editor will begin to simulate running each selected webtask through the migration process. Once completed, a status for each webtask will be displayed. Located at the top of this display is a summary of the process with counts of the webtasks with the state. You can click these labels to filter the display to only show those webtasks.
 
 [![Simulation Result](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result.png)
 
@@ -62,15 +62,31 @@ This will copy each of the webtasks selected for the dry run simulation and all 
 To start the import process from the editor desktop:
 
 - Click the `Import from Node 4` button.
-- Select the webtasks you want import by ticking the checkbox next to each task.
+- Select the webtasks you want to import by ticking the checkbox next to each task.
     - **Note:** By default all webtasks will be selected.
 - Click the `Import (#)` button.
 
 [![Import](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-import.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-import.png)
 
-The editor will begin to run each selected webtask through the migration process. Once completed, a status for each webtask will be displayed similar to the dry run display.You can view a full screen migration report by clicking the `View full report` button.
+The editor will begin to run each selected webtask through the migration process. Once completed, a status for each webtask will be displayed similar to the dry run display.You can view a full-screen migration report by clicking the `View full report` button.
 
 **Note:** The migration process will create a new webtask named **webtaskio-migration-report**. You can view the migration report at any time by viewing the public URL of this webtask.
+
+### Test Execution in the Node 8 Environment
+
+Once the migration process is complete, you will see a list of your webtasks. It is advised that you go through each of the tasks and ensure they execute as expected. See the [Troubleshooting Webtasks Using the Editor](https://auth0.com/blog/troubleshooting-webtasks-using-the-editor/) post for instructions on diagnosing issues using the editor.
+
+### Switch Profile to Node 8
+
+After testing your webtasks in the new Node 8 environment and are satisfied they execute as expected, the final step is to switch your webtask.io profile to the Node 8 environment permanently. This process will delete any active CRON jobs and webtasks on the Node 4 environment.
+
+To switch:
+
+- Click the `Permanently switch to Node 8` button.
+- Read the warning message in the **Permanently Switch to Node 8** dialog.
+- Click the `Yes` button.
+
+[![Switch to Node 8](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-profile.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-profile.png)
 
 ### Support
 
