@@ -13,6 +13,15 @@ If you have not completed the migration process as described in this document by
 1. Test execution in the Node 8 environment.
 1. Switch profile to Node 8 with the `Permanently switch to Node 8` button.
 
+### Switch the Editor to the Node 8 Environment
+
+The webtask.io editor has been updated to allow you to switch between the Node 4 and Node 8 environments. To begin the migration process, you must switch to the Node 8 environment.
+
+- Navigate to [webtask.io/make}(https://webtask.io/make), and authenticate. 
+- Click the `Switch to Node 8` button located in the upper left-hand corner. 
+
+[![Node 4 Editor](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments.png)
+
 ### Support
 
 If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://github.com/auth0/wt-cli/wiki/Node8-Migration-Warnings).  
