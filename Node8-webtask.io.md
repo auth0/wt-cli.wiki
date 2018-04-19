@@ -31,7 +31,7 @@ After switching to the Node 8 environment, the editor will display the **Import 
 To run the dry run simulation, follow these steps:
 
 - If the **Import From Node 4** dialog is not displayed, click the `Import from Node 4` button.
-- Select the webtasks you want to run the simulation on by ticking the checkbox next to each task.
+- Select the webtasks you want to run the simulation on by ticking the checkbox next to each webtask.
     - **Note:** By default all webtasks will be selected.
 - Click the `Dry run (#)` button.
 
@@ -62,7 +62,7 @@ This will copy each of the webtasks selected for the dry run simulation and all 
 To start the import process from the editor desktop:
 
 - Click the `Import from Node 4` button.
-- Select the webtasks you want to import by ticking the checkbox next to each task.
+- Select the webtasks you want to import by ticking the checkbox next to each webtask.
     - **Note:** By default all webtasks will be selected.
 - Click the `Import (#)` button.
 
@@ -74,7 +74,7 @@ The editor will begin to run each selected webtask through the migration process
 
 ### Test Execution in the Node 8 Environment
 
-Once the migration process is complete, you will see a list of your webtasks. It is advised that you go through each of the tasks and ensure they execute as expected. See the [Troubleshooting Webtasks Using the Editor](https://auth0.com/blog/troubleshooting-webtasks-using-the-editor/) post for instructions on diagnosing issues using the editor.
+Once the migration process is complete, you will see a list of your webtasks. It is advised that you go through each of the webtasks and ensure they execute as expected. See the [Troubleshooting Webtasks Using the Editor](https://auth0.com/blog/troubleshooting-webtasks-using-the-editor/) post for instructions on diagnosing issues using the editor.
 
 **Note:** The Node 8 webtasks have a URL that is different from the URL of the corresponding Node 4 webtasks, so you need to update all systems that depend on them.
 
