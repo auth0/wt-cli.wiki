@@ -76,6 +76,8 @@ The editor will begin to run each selected webtask through the migration process
 
 Once the migration process is complete, you will see a list of your webtasks. It is advised that you go through each of the tasks and ensure they execute as expected. See the [Troubleshooting Webtasks Using the Editor](https://auth0.com/blog/troubleshooting-webtasks-using-the-editor/) post for instructions on diagnosing issues using the editor.
 
+**Note:** THe node 8 webtasks have a URL that is different from the URL of the corresponding Node 4 webtasks, so you need to update all systems that depend on them.
+
 ### Switch Profile to Node 8
 
 After testing your webtasks in the new Node 8 environment and are satisfied they execute as expected, the final step is to switch your webtask.io profile to the Node 8 environment permanently. This process will delete any active CRON jobs and webtasks on the Node 4 environment.
@@ -87,6 +89,8 @@ To switch:
 - Click the `Yes` button.
 
 [![Switch to Node 8](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-profile.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-profile.png)
+
+You have now successfully migrated your webtasks to Node 8. Any new webtasks created will default to the Node 8 environment.
 
 ### Support
 
