@@ -10,17 +10,17 @@ Guidance on how to resolve each type of warning is given below. The list of warn
 
 | Error| Description|
 | -------------:|:-------------|
-|**[analysisFailed](#AnalysisFailed)**|The attempt to analyzer the webtask code failed|
-|**[activeCron](#ActiveCron)**|An active CRON job was migrated to the new Node8 deployment|
-|**[unknownVersion](#UnknownVersion)**|The webtask uses a node module, the version of which could not be determined|
-|**[dynamicRequire](#DynamicRequire)**|The webtask code has a require() with a non-string literal value|
+|**[analysisFailed](#analysisFailed)**|The attempt to analyzer the webtask code failed|
+|**[activeCron](#activeCron)**|An active CRON job was migrated to the new Node8 deployment|
+|**[unknownVersion](#unknownVersion)**|The webtask uses a node module, the version of which could not be determined|
+|**[dynamicRequire](#dynamicRequire)**|The webtask code has a require() with a non-string literal value|
 |**[unknownGlobal](#UnknownGlobal)**|The webtask code uses a non-platform global|
-|**[provisioningModule](#ProvisioningModule)**|The webtask code requires an npm module that is currently being provisioned on the webtasks platform|
-|**[unsupportedModule](#UnsupportedModule)**|The webtask code requires a version of an npm module that is not supported on Node8|
-|**[unknownCompiler](#UnknownCompiler)**|The webtask uses a compiler that may require additional node module dependencies to be declared|
+|**[provisioningModule](#provisioningModule)**|The webtask code requires an npm module that is currently being provisioned on the webtasks platform|
+|**[unsupportedModule](#unsupportedModule)**|The webtask code requires a version of an npm module that is not supported on Node8|
+|**[unknownCompiler](#unknownCompiler)**|The webtask uses a compiler that may require additional node module dependencies to be declared|
 |**[unsupportedClaim](#unsupportedClaim)**|The webtask uses a deprecated feature that is not supported on the Node8 deployment|
-|**[hostDetected](#HostDetected)**|The webtask uses a host for custom domain support|
-|**[githubDetected](#GithubDected)**|Thewebtask uses github integration|
+|**[hostDetected](#hostDetected)**|The webtask uses a host for custom domain support|
+|**[githubDetected](#githubDected)**|Thewebtask uses GitHub integration|
 
 ## AnalysisFailed
 
