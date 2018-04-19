@@ -41,7 +41,7 @@ The editor will begin to simulate running each selected webtask through the migr
 
 [![Simulation Result](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run-result.png)
 
-To view details on the warnings generated in the simulation process, click the **warnings** link next to the webtask. See the [Migration Guidance for Warnings](https://github.com/auth0/wt-cli/wiki/Node8-Migration-Warnings) document for details on each warning and remediation steps.
+To view details on the warnings generated in the simulation process, click the **warnings** link next to the webtask. See the [Migration Guidance for Warnings](https://github.com/auth0/wt-cli/wiki/Node-8-Migration-Warnings) document for details on each warning and remediation steps.
 
 [![Migration Warning](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-migration-warning.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-migration-warning.png)
 
@@ -96,6 +96,6 @@ You have now successfully migrated your webtasks to Node 8. Any new webtasks cre
 
 ### Support
 
-If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://github.com/auth0/wt-cli/wiki/Node8-Migration-Warnings).  
+If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://github.com/auth0/wt-cli/wiki/Node-8-Migration-Warnings).  
 
 If you have any questions, you can find us on [webtask-chat.slack.com](https://webtask-chat.slack.com) (you can [join here](https://skynet.run.webtask.io/webtask-signup)). Or you can file an issue in this repository. 
