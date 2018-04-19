@@ -51,6 +51,8 @@ To return to the migration result list, click the `Back to results` button.
 
 Once you are satisfied that you can mitigate any warnings discovered by running the dry run process, you can safely import your Node 4 webtasks to the new Node 8 environment.
 
+**Note:** Switching the migrating a webtask to the Node 8 environment is not a destructive change. The webtask will be copied from the Node 4 environment, leaving the Node 4 version in place.
+
 To start the import process from the dry run results display:
 
 - Click the `Import` button.
