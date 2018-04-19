@@ -11,16 +11,16 @@ Guidance on how to resolve each type of warning is given below. The list of warn
 | Error| Description|
 | -------------:|:-------------|
 |**[analysisFailed](#analysisfailed)**|The attempt to analyzer the webtask code failed|
-|**[activeCron](#activeCron)**|An active CRON job was migrated to the new Node8 deployment|
-|**[unknownVersion](#unknownVersion)**|The webtask uses a node module, the version of which could not be determined|
-|**[dynamicRequire](#dynamicRequire)**|The webtask code has a require() with a non-string literal value|
-|**[unknownGlobal](#UnknownGlobal)**|The webtask code uses a non-platform global|
-|**[provisioningModule](#provisioningModule)**|The webtask code requires an npm module that is currently being provisioned on the webtasks platform|
-|**[unsupportedModule](#unsupportedModule)**|The webtask code requires a version of an npm module that is not supported on Node8|
-|**[unknownCompiler](#unknownCompiler)**|The webtask uses a compiler that may require additional node module dependencies to be declared|
-|**[unsupportedClaim](#unsupportedClaim)**|The webtask uses a deprecated feature that is not supported on the Node8 deployment|
-|**[hostDetected](#hostDetected)**|The webtask uses a host for custom domain support|
-|**[githubDetected](#githubDected)**|Thewebtask uses GitHub integration|
+|**[activeCron](#activecron)**|An active CRON job was migrated to the new Node8 deployment|
+|**[unknownVersion](#unknownversion)**|The webtask uses a node module, the version of which could not be determined|
+|**[dynamicRequire](#dynamicrequire)**|The webtask code has a require() with a non-string literal value|
+|**[unknownGlobal](#unknownglobal)**|The webtask code uses a non-platform global|
+|**[provisioningModule](#provisioningmodule)**|The webtask code requires an npm module that is currently being provisioned on the webtasks platform|
+|**[unsupportedModule](#unsupportedmodule)**|The webtask code requires a version of an npm module that is not supported on Node8|
+|**[unknownCompiler](#unknowncompiler)**|The webtask uses a compiler that may require additional node module dependencies to be declared|
+|**[unsupportedClaim](#unsupportedclaim)**|The webtask uses a deprecated feature that is not supported on the Node8 deployment|
+|**[hostDetected](#hostdetected)**|The webtask uses a host for custom domain support|
+|**[githubDetected](#githubdetected)**|Thewebtask uses GitHub integration|
 
 ## AnalysisFailed
 
