@@ -12,14 +12,14 @@ Ensure you are using wt-cli@9.3 or later.
 1. Use `wt profile ls` to get a sense of the scope of the migration work.   
 2. Use `wt profile migrate` to migrate select or all webtasks from Node 4 to Node 8.  
 3. Use `wt edit {webtask_name} --node8` to edit and test a copy of your webtask in the Node 8 environment.  
-4. Use `wt init --node8` to permanently upgrade your wt-cli profile to use Node 8 environment going forward.  
+4. Use `wt profile migrate --finalize` to permanently upgrade your wt-cli profile to use Node 8 environment going forward.  
 
 **NOTE** If you are using *wt-cli* with more than the default profile, commands above need to be run separately for each profile, i.e. 
 
 ```bash
 wt profile migrate {profile_name}
 wt edit -p {profile_name} {webtask_name} --node8
-wt init -p {profile_name} --node8
+wt profile migrate {profile_name} --finalize
 ```
 
 ### Get a sense of the scope of the migration work
@@ -60,7 +60,7 @@ Ensure you are using wt-cli@9.2 or later.
 
 **WARNING** This step is irreversible and will permanently delete your Node 4 CRON jobs and webtasks. 
 
-Once you have ported and tested all relevant webtasks from Node 4 to Node 8, you can *permanently* update your wt-cli profile to use Node 8. To do this, run `wt init --node8` (for the default profile) or `wt init -p {profile_name} --node8`, and use the same credentials you used originally when setting up wt-cli for that profile. After the initialization is complete, all default `wt` commands will manage your Node 8 webtasks, and **all Node 4 CRON jobs and webtasks will be deleted**. 
+Once you have ported and tested all relevant webtasks from Node 4 to Node 8, you can *permanently* update your wt-cli profile to use Node 8. To do this, run `wt profile migrate --finalize` (for the default profile) or `wt profile migrate {profile_name} --finalize`, and use the same credentials you used originally when setting up wt-cli for that profile. After the initialization is complete, all default `wt` commands will manage your Node 8 webtasks, and **all Node 4 CRON jobs and webtasks will be deleted**. 
 
 ### wt-cli migration synopsis
 
@@ -94,7 +94,7 @@ Get a simulation of the migration process of all webtasks in a given profile *ex
 
 Edit a Node 8 copy of a webtask. This command requires that the webtask had been previously migrated using `wt profile migrate` command.
 
-`wt init --node8`
+`wt profile migrate --finalize`
 
 Permanently switches the wt-cli profile from Node 4 to Node 8. You should run this command to complete the process after you have migrated all relevant webtasks with `wt profile migrate` and tested them with `wt edit {webtask_name} --node8`. **NOTE** you must use the same credentials to authenticate as were used during the original setup. **WARNING** this command will delete all your Node 4 CRON jobs and webtasks. 
 
