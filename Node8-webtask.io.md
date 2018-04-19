@@ -20,7 +20,7 @@ The webtask.io editor has been updated to allow you to switch between the Node 4
 - Navigate to [webtask.io/make](https://webtask.io/make), and authenticate. 
 - Click the `Switch to Node 8` button located in the upper left-hand corner. 
 
-[![Node 4 Editor](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments2.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments2.png)
+[![Node 4 Editor](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments3.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-switch-environments3.png)
 
 **Note:** Switching the editor to the Node 8 environment is not a destructive change. You can easily switch back using the `Switch back to Node 4` button or by simply refreshing your browser.
 
@@ -35,7 +35,7 @@ To run the dry run simulation, follow these steps:
     - **Note:** By default all webtasks will be selected.
 - Click the `Dry run (#)` button.
 
-[![Dry Run](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run.png)
+[![Dry Run](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run2.png)](https://cdn.auth0.com/website/blog/extend/webtask-io-migrating-to-node-8/node8-editor-dry-run2.png)
 
 The editor will begin to simulate running each selected webtask through the migration process. Once completed, a status for each webtask will be displayed. Located at the top of this display is a summary of the process with counts of the webtasks with the state. You can click these labels to filter the display to only show those webtasks.
 
