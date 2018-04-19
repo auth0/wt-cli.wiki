@@ -33,19 +33,19 @@ You most likely have received this warning for one of two reasons:
 
 If you are using a compiler with the webtask, try executing the webtask on the Node8 deployment. If the webtask executes successfully, you can ignore this warning.
 
-If you are not using a compiler, look for syntax errors in the webtask code that may need to be fixed for the webtask to execute successfully. After you have fixed all the syntax errors, you may also need to ensure that all of the npm modules required in the code are declared as dependencies via metadata. For a discussion on declaring dependencies, see: <TO DO>.
+If you are not using a compiler, look for syntax errors in the webtask code that may need to be fixed for the webtask to execute successfully. After you have fixed all the syntax errors, you may also need to ensure that all of the npm modules required in the code are declared as dependencies via metadata.
 
 ## ActiveCron
 
 When migrating a webtask from the Node4 to the Node8 deployment, the process will try to detect CRON jobs associated with the webtask and migrate the CRON job as well. If the CRON job was in an 'active' state on the Node4 deployment, it will also be created on the Node8 deployment in an 'active' state. Therefore, the CRON job will be executing in both deployments--effectively executing twice.
 
-If the CRON job is executing successfully on the Node8 deployment, you can safely disable the CRON job on the Node4 deployment. For a discussion on changing the state of a CRON job, see: <TO DO>.
+If the CRON job is executing successfully on the Node8 deployment, you can safely disable the CRON job on the Node4 deployment.
 
 ## UnknownVersion
 
 The migration process analyzed the webtask code and detected a require in the code for an npm module. However, the version of the npm module could not be determined.
 
-If you received this warning, ensure that the npm module with the correct version is declared as a dependency via metadata. For a discussion on declaring dependencies, see: <TO DO>.
+If you received this warning, ensure that the npm module with the correct version is declared as a dependency via metadata.
 
 ## DynamicRequire
 
@@ -56,13 +56,13 @@ const lodashModuleName = 'lodash';
 const _ = require(lodashModuleName);
 ```
 
-If you received this warning, ensure that all of the npm modules that might possibly be required are declared as dependencies via metadata. For a discussion on declaring dependencies, see: <TO DO>.
+If you received this warning, ensure that all of the npm modules that might possibly be required are declared as dependencies via metadata.
 
 ## UnknownGlobal
 
 The migration process analyzed the webtask code and detected an unknown, non-platform global. It is possible that this global may assume an implicit dependency that was never declared, but happened to be present on the Node 4 deployment but is not present on the Node8 deployment.
 
-If you received this warning, ensure that all of the npm modules that might possibly be required for the webtask to execute successfully are declared as dependencies via metadata. For a discussion on declaring dependencies, see: <TO DO>.
+If you received this warning, ensure that all of the npm modules that might possibly be required for the webtask to execute successfully are declared as dependencies via metadata.
 
 ## ProvisioningModule
 
@@ -70,13 +70,13 @@ The migration process analyzed the webtask code and discovered an npm module dep
 
 ## UnsupportedModule
 
-The migration process analyzed the webtask code and discovered an npm module dependency. Unfortunately, the given version of that npm module is not supported with Node8. Most likely there is a newer version of the module that is supported on Node8. You will need to update your webtask code to use that newer version of the npm module and then declare the npm module and version as a dependency via metadata. For a discussion on declaring dependencies, see: <TO DO>.
+The migration process analyzed the webtask code and discovered an npm module dependency. Unfortunately, the given version of that npm module is not supported with Node8. Most likely there is a newer version of the module that is supported on Node8. You will need to update your webtask code to use that newer version of the npm module and then declare the npm module and version as a dependency via metadata.
 
 ## UnknownCompiler
 
-The migration process will detect if a webtask uses a compiler. If the compiler is an npm module, it will add the npm module as a dependency declared via the webtask metadata. If the compiler is host at a public URL, it will attempt to retrieve and analyze the compiler code to discover all npm module dependencies that need to be declared via metadata for webtask to execute successfully on the Node8 deployment.
+The migration process will detect if a webtask uses a compiler. If the compiler is an npm module, it will add the npm module as a dependency declared via the webtask metadata. If the compiler is hosted at a public URL, it will attempt to retrieve and analyze the compiler code to discover all npm module dependencies that need to be declared via metadata for webtask to execute successfully on the Node8 deployment.
 
-If you received this warning, the compiler code used by the webtask could not be analyzed successfully, so not all npm module dependencies might have been discovered. If the compiler is itself an npm module, ensure that it is declared as an npm module dependency via metadata. If the compiler is hosted at a public URL and requires other npm modules, ensure that those npm modules are declared as dependencies via metadata. For a discussion on declaring dependencies, see: <TO DO>.
+If you received this warning, the compiler code used by the webtask could not be analyzed successfully, so not all npm module dependencies might have been discovered. If the compiler is itself an npm module, ensure that it is declared as an npm module dependency via metadata. If the compiler is hosted at a public URL and requires other npm modules, ensure that those npm modules are declared as dependencies via metadata.
 
 ## UnsupportedClaim
 
@@ -88,8 +88,8 @@ Regarding the `mb` claim, if your webtask code relying on the webtask platform t
 
 ## HostDetected
 
-The migration process detected that the webtask uses a host name for custom domain name support. You will need to update the CNAME record with your hosting provider to point to the new deployment URL for the Node 8 deployment.
+The migration process detected that the webtask uses a hostname for custom domain name support. You will need to update the CNAME record with your hosting provider to point to the new deployment URL for the Node 8 deployment.
 
 ## GithubDetected
 
-The mirgration process detected that the webtask uses the github integration feature. You will need to re-enable github integration on the Node 8 deployment.
+The migration process detected that the webtask uses the GitHub integration feature. You will need to re-enable GitHub integration on the Node 8 deployment.
