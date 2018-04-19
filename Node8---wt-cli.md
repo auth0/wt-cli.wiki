@@ -106,7 +106,7 @@ After the profile had been permanently switched to Node 8, edits the Node 8 webt
 
 ### Support
 
-If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://github.com/auth0/wt-cli/wiki/Node8-Migration-Warnings).  
+If you encounter warnings during the webtask migration process, you can get more information about common causes and remedies [here](https://github.com/auth0/wt-cli/wiki/Node-8-Migration-Warnings).  
 
 If you have any questions, you can find us on [webtask-chat.slack.com](https://webtask-chat.slack.com) (you can [join here](https://skynet.run.webtask.io/webtask-signup)). Or you can file an issue in this repository. 
 
