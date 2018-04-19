@@ -10,7 +10,7 @@ Guidance on how to resolve each type of warning is given below. The list of warn
 
 | Error| Description|
 | -------------:|:-------------|
-|**[analysisFailed](#analysisFailed)**|The attempt to analyzer the webtask code failed|
+|**[analysisFailed](#analysisfailed)**|The attempt to analyzer the webtask code failed|
 |**[activeCron](#activeCron)**|An active CRON job was migrated to the new Node8 deployment|
 |**[unknownVersion](#unknownVersion)**|The webtask uses a node module, the version of which could not be determined|
 |**[dynamicRequire](#dynamicRequire)**|The webtask code has a require() with a non-string literal value|
