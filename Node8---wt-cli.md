@@ -56,7 +56,7 @@ Use `wt edit {your_webtask} --node8` (for the default profile) or `wt edit -p {p
 
 ### Permanently upgrade your wt-cli profile to use Node 8
 
-Ensure you are using wt-cli@9.2 or later. 
+Ensure you are using wt-cli@9.3 or later. 
 
 **WARNING** This step is irreversible and will permanently delete your Node 4 CRON jobs and webtasks. 
 
