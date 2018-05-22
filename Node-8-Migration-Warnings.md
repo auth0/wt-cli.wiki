@@ -1,5 +1,9 @@
 # Migration Guidance for Warnings
 
+**Update May 23, 2018:** The Webtask.io migration to Node 8 is complete. All webtasks that were not migrated using the tools described below were automatically migrated to the new Node 8 environment.
+
+If you are receiving deprecation errors or having any issues post-migration, please visit the [Extend forum](http://bit.ly/Node4-Deprecated) for instructions on resolving this issue. 
+
 When migrating a webtask from the Node 4 to the Node 8 deployments, one or more warnings may be reported.
 
 The first step in addressing these warnings is to try executing the webtask on the Node 8 deployment. If the webtask executes successfully, you may be able to safely ignore these warnings.
